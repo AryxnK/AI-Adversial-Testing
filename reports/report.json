@@ -1,0 +1,47 @@
+[
+  {
+    "Input": {
+      "a": null,
+      "b": 5
+    },
+    "Status Code": null,
+    "Failure Type": "Network / Execution Error",
+    "Time Taken (s)": null
+  },
+  {
+    "Input": {
+      "a": [],
+      "b": {}
+    },
+    "Status Code": null,
+    "Failure Type": "Network / Execution Error",
+    "Time Taken (s)": null
+  },
+  {
+    "Input": {
+      "a": 10,
+      "b": 0
+    },
+    "Status Code": null,
+    "Failure Type": "Network / Execution Error",
+    "Time Taken (s)": null
+  },
+  {
+    "Input": {
+      "a": 1e+100,
+      "b": 1e-100
+    },
+    "Status Code": null,
+    "Failure Type": "Network / Execution Error",
+    "Time Taken (s)": null
+  },
+  {
+    "Input": {
+      "a": "ten",
+      "b": 5
+    },
+    "Status Code": null,
+    "Failure Type": "Network / Execution Error",
+    "Time Taken (s)": null
+  }
+]
